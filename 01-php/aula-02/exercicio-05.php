@@ -1,3 +1,4 @@
+//corrigido: chaves no else.
 <?php
 $correctUser = "Brian";
 $correctPassword = "Brian123";
@@ -14,16 +15,16 @@ while(!$logado){
         }else{
             $userBool = True;
         }
-    }else
-
+    }
     if($userBool == true){
         $password = readline("Informe sua senha: ");
         if($password != $correctPassword){
             echo "\nSenha incorreta, tente novamente.\n";
                 continue;
         }
-        else
+        else{
             echo "Seja Bem vindo de volta $correctUser!\n";
             $logado = true;
+        }
     }
 }
