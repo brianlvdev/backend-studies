@@ -1,5 +1,6 @@
-//corrigido fmod -> operador (%) 
+
 <?php
+//corrigido fmod -> operador (%) 
 echo "Welcome to my calc in php\n";
 $quit = false;
 while(!$quit){
@@ -27,7 +28,7 @@ while(!$quit){
         }
         case "4":{
             if($num2 == 0){
-                echo "numero invalido. denominadores negativos nao sao validos.\n";
+                echo "error.\n";
                 break;
             }
             $res = (float) $num1 / $num2;
@@ -36,7 +37,7 @@ while(!$quit){
         }
         case "5":{
             if($num2 == 0){
-                echo "numero invalido. denominadores negativos nao sao validos.\n";
+                echo "error.\n";
                 break;
             }
             $res = ($num1 % $num2);

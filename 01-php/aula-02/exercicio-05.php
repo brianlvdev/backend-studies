@@ -1,5 +1,6 @@
-//corrigido: chaves no else.
+
 <?php
+//corrigido: chaves no else.
 $correctUser = "Brian";
 $correctPassword = "Brian123";
 $logado = false;

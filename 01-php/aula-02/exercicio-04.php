@@ -1,5 +1,6 @@
-//corrigido condicional de numeros para as notas e um laço para a entrada de notas + number_format() direto no echo. 
 <?php
+//corrigido condicional de numeros para as notas e um laço para a entrada de notas + number_format() direto no echo. 
+
 echo "Media Notas\n";
 $ok = false;
 $nota1 = 0;
@@ -8,7 +9,7 @@ $nota3 = 0;
 
 while(!$ok){
     echo "Informe o valor das notas\n";
-    $nota1 = (float) readline("nota 1: \n");
+    $nota1 = readline("nota 1: \n");
     if($nota1 < 0 || $nota1 > 10 ){
         echo"valor invalido\n";
         continue;

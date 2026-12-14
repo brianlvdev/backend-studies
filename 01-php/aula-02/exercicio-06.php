@@ -50,7 +50,7 @@ if ($authUser == 1) {
     $desconto = (5 / 100) ;
 } else {
     $desconto = 0;
-}
+} 
 $novoValor = 0;
 if ($valorCompra < 100) {
     $desconto = $desconto * $valorCompra;
