@@ -2,7 +2,7 @@
 /*
 - Crie um array contendo cinco linguagens de programação.
 - Adicione mais duas linguagens ao array.
-- Altere o valor do segundo elemento.
+- Altere o valor do segundo elemento. [1] e nao [2]
 - Exiba a quantidade total de elementos.
 - Exiba todas as linguagens utilizando foreach. 
 */

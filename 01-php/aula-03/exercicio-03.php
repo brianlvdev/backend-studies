@@ -6,26 +6,16 @@ $sistemaNotas = [];
 echo"Seja bem vindo ao sistema de notas feito por: Brian Vianna\n=========================\n";
 $aluno = readline("Digite o nome do aluno: ");
 // poderia colocar uma verificacao caso coloque um numero ao inves de um nome real...
-$numNotas = readline("Quantas notas de $aluno deseja cadastrar?: ");
+$numNotas = readline("Quantas notas de $aluno deseja cadastrar?: "); // fazer verificacao de nome, lê e compara is_numeric() -> false? keep. true? exit.
 // poderia colocar também uma outra verificacao como menor que 3, ja que estamos trabalhando com media...
-while($numNotas <= 0){
+if($numNotas <= 0){
     echo"[ERRO] O numero minimo de notas para cadastrar é 1..\n";
-    $numNotas = readline("Numero de notas: \n");
+    exit;
 }
 while($numNotas > 0){
     $mediaNotas = readline("Aluno: $aluno\n Nota ($numNotas): ");
-    if($mediaNotas <= 0 || $mediaNotas > 10){
+    if((!is_numeric($mediaNotas) && $mediaNotas < 0) || $mediaNotas > 10){
         echo"valor invalido para nota.\n";
-        while($mediaNotas <= 0){
-        $mediaNotas = readline("Aluno: $aluno\n Nota ($numNotas): ");
-        }
-        continue;
-    }
-    if(!is_numeric($mediaNotas)){
-        echo"Digite apenas numeros..\n";
-        while(!is_numeric($mediaNotas)){
-        $mediaNotas = readline("Aluno: $aluno\n Nota ($numNotas): ");
-        }
         continue;
     }
     $mediaNotas = (float)$mediaNotas;

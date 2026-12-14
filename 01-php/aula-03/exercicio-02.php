@@ -10,28 +10,28 @@ utilize foreach para exibir as chaves e seus respectivos valores.
 */
 
 // adicionei aqui pra poder colocar entrada do usuario sem ter problemas como o: "Undefined variable '$email'.intelephense(P1008)". achei que fosse a melhor solucao.
-$nome = "";
-$idade = "";
-$email = "";
-$curso = "";
+#$nome = "";
+#$idade = "";
+#$email = "";
+#$curso = "";
 
 $arrayAssoc = [
-    "nome" => $nome,
-    "idade" => $idade,
-    "email" => $email,
-    "curso" => $curso
+    "nome" => $nome = "",
+    "idade" => $idade = "",
+    "email" => $email = "",
+    "curso" => $curso = ""
 ];
 
 echo"Adicione suas informacoes ao Array\n";
 foreach($arrayAssoc as $chave => $valor){
     echo $chave.": ".$valor;
-    $arrayAssoc["$chave"] = readline("")."\n";
+    $arrayAssoc["$chave"] = readline("");
    
 }
 echo"============================\n";
 foreach($arrayAssoc as $chave => $valor){
     
-    echo $chave.": ".$valor;
+    echo $chave.": ".$valor."\n";
 }
 
 
