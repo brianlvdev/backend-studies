@@ -8,7 +8,7 @@ class Produto{
 
     // metodos
     public function __construct(string $etiqueta, float $valor, int $quantidade){
-        if($etiqueta === trim(" ")){ //trim()+ alguma outra funcao de validacao de espaco
+        if(trim($etiqueta) === ""){ //trim()+ alguma outra funcao de validacao de espaco
             throw new InvalidArgumentException("Valor Invalido");
         }else if($valor <= 0){ // <= 0 pq n vai querer add um item a 0 reais ne
             throw new InvalidArgumentException("Valor Invalido");
@@ -44,7 +44,7 @@ class Produto{
         $this->estoque += $newQuantidade;
     } // posteriormente colocar uma validacao s_numeric() em ambas
     public function removerEstoque(int $newQuantidade):void{
-    if($newQuantidade > $this->estoque || $newQuantidade < 0){ // > proteje caso tente remover mais do que o estoque atual
+    if($newQuantidade > $this->estoque || $newQuantidade <= 0){ // > proteje caso tente remover mais do que o estoque atual
             throw new InvalidArgumentException("Quantidade Invalida.");
         }
         $this->estoque -= $newQuantidade;
