@@ -1,7 +1,7 @@
 <?php
 class contaBancaria{
     public string $titular;
-    private float $saldo;
+    private float $saldo = 0;
 
     
     // metodo getSaldo | coloquei getSaldo antes so por querer mesmo
