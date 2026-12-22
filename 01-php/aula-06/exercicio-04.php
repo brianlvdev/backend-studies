@@ -7,7 +7,7 @@ class Funcionario{
     
     // metodos da classe pai
     public function __construct(string $nome, float $salario){
-        if(trim($nome) == ""){
+        if(trim($nome) === ""){ # * == -> === *
             throw new InvalidArgumentException("Nome Invalido");
         }else if($salario <= 0){ //talvez <= 0, quem tem salario de 0 ne?
             throw new InvalidArgumentException("Valor Invalido");
@@ -40,14 +40,15 @@ class Desenvolvedor extends Funcionario{
 $gerente = new Gerente("Gerente Regional:", 5000);
 $dev = new Desenvolvedor("Dev:", 3000);
 
-echo $gerente->getSalario();
-echo $dev->getSalario();
+echo "Salario:".$gerente->getSalario().PHP_EOL;
+echo "Salario:".$dev->getSalario().PHP_EOL;
+
 
 $gerente->aplicarBonus();
 $dev->aplicarAumento(20);
 
-echo $gerente->getSalario();
-echo $dev->getSalario();
+echo "Pós\n"."Salario:".$gerente->getSalario().PHP_EOL;
+echo "Salario:".$dev->getSalario().PHP_EOL;
 
 
 
