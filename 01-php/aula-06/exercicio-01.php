@@ -24,4 +24,15 @@ class contaBancaria{
         }
         $this->saldo -= $valorSaque;     
     }
+    // metodo trasnferir
+    public function transferir(contaBancaria $destino, float $valorTrasnferido): void{
+        if($this->saldo < $valorTrasnferido || $valorTrasnferido < 0){
+            throw new InvalidArgumentException("Valor invalido");
+        }
+        // $this é a conta de origem, estou esquecendo de algo?
+        // nao precisa de condição, os metodos usados ja possuem suas proprias condições
+        $this->sacar($valorTrasnferido);
+        $destino->depositar($valorTrasnferido);
+
+    }
 }
