@@ -8,7 +8,7 @@ function subtrair(int $a, int $b){
     return $res;
 }
 function multiplicar(int $a, int $b){
-    $res = $a+$b; 
+    $res = $a * $b; 
     return $res;
 }
 function dividir(float $a, float $b){
